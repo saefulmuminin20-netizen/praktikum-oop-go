@@ -40,3 +40,4 @@ Saat pertama kali dijalankan, Docker mengunduh image Go. Lakukan di rumah supaya
 ## Materi
 
 - [Pertemuan 1: struct, method, dan enkapsulasi](pertemuan-1.md)
+- [Pertemuan 2: komposisi dan embedding](pertemuan-2.md)
